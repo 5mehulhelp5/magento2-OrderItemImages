@@ -10,6 +10,7 @@ namespace Avenyra\OrderItemImages\Plugin\Block\Adminhtml\Order\View\Items\Render
 
 use Avenyra\OrderItemImages\Helper\Image as ImageHelper;
 use Magento\Framework\DataObject;
+use Magento\Framework\Escaper;
 use Magento\Sales\Block\Adminhtml\Order\View\Items\Renderer\DefaultRenderer as Subject;
 
 /**
@@ -19,9 +20,11 @@ class DefaultRenderer
 {
     /**
      * @param ImageHelper $imageHelper
+     * @param Escaper $escaper
      */
     public function __construct(
-        private readonly ImageHelper $imageHelper
+        private readonly ImageHelper $imageHelper,
+        private readonly Escaper $escaper
     ) {
     }
 
@@ -38,7 +41,7 @@ class DefaultRenderer
     {
         if ($column === "product-thumbnail") {
             $imageUrl = !empty($item->getData('product_thumbnail_url')) ? $item->getData('product_thumbnail_url') : $this->imageHelper->getPlaceholderUrl();
-            $result = '<img src="' . $imageUrl . '" height="90" alt="" align="left" style="padding-right:2px;">';
+            $result = '<img src="' . $this->escaper->escapeUrl($imageUrl) . '" height="90" alt="" align="left" style="padding-right:2px;">';
         }
         return $result;
     }

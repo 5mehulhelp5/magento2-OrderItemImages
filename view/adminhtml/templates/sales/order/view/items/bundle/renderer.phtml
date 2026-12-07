@@ -179,6 +179,7 @@ $catalogHelper = $block->getData('catalogHelper');
 <?php endforeach; ?>
 <?php if ($_showlastRow): ?>
     <tr<?php if (!$block->canDisplayGiftmessage()) { echo ' class="border"'; } ?>>
+        <td class="col-product-thumbnail"></td>
         <td class="col-product">
             <?php if ($block->getOrderOptions()): ?>
                 <dl class="item-options">

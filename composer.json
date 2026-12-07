@@ -1,6 +1,6 @@
 {
   "name": "avenyra/module-order-item-images",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A Magento 2 module that captures and stores product thumbnail images for order items, making them available in the admin panel on order view page and via GraphQL for headless storefronts.",
   "type": "magento2-module",
   "license": [

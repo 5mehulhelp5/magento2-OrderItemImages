@@ -55,7 +55,7 @@ class SaveProductThumbnailUrl implements ObserverInterface
             $this->logger->error(
                 'Error storing product thumbnails for order',
                 [
-                    'order_id' => $order->getEntityId() ?? 'unknown',
+                    'order_id' => $order?->getEntityId() ?? 'unknown',
                     'exception' => $e->getMessage(),
                     'trace' => $e->getTraceAsString()
                 ]

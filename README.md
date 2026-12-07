@@ -1,6 +1,6 @@
-[![Latest Stable Version](http://poser.pugx.org/avenyra/module-order-item-images/v)](https://packagist.org/packages/avenyra/module-order-item-images)
-[![Total Downloads](http://poser.pugx.org/avenyra/module-order-item-images/downloads)](https://packagist.org/packages/avenyra/module-order-item-images)
-[![License](http://poser.pugx.org/avenyra/module-order-item-images/license)](https://packagist.org/packages/avenyra/module-order-item-images)
+[![Latest Stable Version](https://poser.pugx.org/avenyra/module-order-item-images/v)](https://packagist.org/packages/avenyra/module-order-item-images)
+[![Total Downloads](https://poser.pugx.org/avenyra/module-order-item-images/downloads)](https://packagist.org/packages/avenyra/module-order-item-images)
+[![License](https://poser.pugx.org/avenyra/module-order-item-images/license)](https://packagist.org/packages/avenyra/module-order-item-images)
 
 # Avenyra Order Item Images
 
@@ -15,10 +15,10 @@ A Magento 2 module that captures and stores product thumbnail images for order i
 - **Database Storage**: Stores thumbnail URLs in the database to preserve historical product images
 - **Placeholder Fallback**: Automatically uses placeholder images when product images are unavailable
 
-## Requirements
+## System Requirements
 
-- PHP 8.1+
-- Magento 2.4.5+
+- **PHP**: 8.1+
+- **Magento**: 2.4.5+
 
 ## Installation
 
@@ -48,10 +48,10 @@ When a customer completes checkout, the module:
 
 The module enhances the order view page by:
 
-- Adding a "Thumbnail" column to the order items grid
+- Adding a "Product Image" column to the order items grid
 - Displaying product images (90px height) for visual identification
 
-### ScreenShots
+### Screenshots
 #### Configurable Products
 <img width="1920" height="919" alt="av_orderitemimages_1" src="https://github.com/user-attachments/assets/dd9aa390-86a8-4db8-bf00-1d5f9e467452" />
 
@@ -123,3 +123,7 @@ Found a bug or issue? Please <a href="https://github.com/Avenyra/magento2-OrderI
 ## Author
 
 **Avenyra Solutions**
+
+## License
+
+This module is licensed under the [MIT License](https://opensource.org/licenses/MIT).
